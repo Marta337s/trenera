@@ -1,0 +1,107 @@
+[
+  {
+    "id": "toe_touch",
+    "name": "Dotknięcie palców stóp",
+    "english_name": "Toe Touch",
+    "body_part": "Plecy i nogi",
+    "category": "rozciąganie",
+    "description": "Skłon tułowia w przód w pozycji stojącej.",
+    "instructions": "Stań stabilnie i wykonaj spokojny skłon w komfortowym zakresie, bez wymuszania dotknięcia stóp.",
+    "image": "assets/exercises/toe_touch.png",
+    "analysis_supported": false,
+    "source": "https://info.functionalmovement.com/qs-welcome",
+    "steps": [
+      "Stań stabilnie, stopy oprzyj na podłożu.",
+      "Powoli pochyl tułów i skieruj dłonie ku stopom.",
+      "Wróć spokojnie do pozycji stojącej."
+    ],
+    "common_errors": [
+      "Wymuszanie dotknięcia stóp",
+      "Gwałtowne pogłębianie skłonu"
+    ]
+  },
+  {
+    "id": "shoulder_mobility",
+    "name": "Mobilność obręczy barkowej",
+    "english_name": "Shoulder Mobility",
+    "body_part": "Barki",
+    "category": "mobilizacja",
+    "description": "Ruch ramion służący obserwacji zakresu ruchu barków.",
+    "instructions": "Stań prosto. Poruszaj ramionami w komfortowym zakresie, bez wymuszania ruchu za plecami.",
+    "image": "assets/exercises/shoulder_mobility.png",
+    "analysis_supported": false,
+    "source": "https://info.functionalmovement.com/qs-welcome",
+    "steps": [
+      "Stań prosto i rozluźnij barki.",
+      "Poruszaj ramionami w wygodnym zakresie.",
+      "Wróć do pozycji neutralnej i zmień stronę."
+    ],
+    "common_errors": [
+      "Wymuszanie zakresu ruchu",
+      "Gwałtowne ruchy ramion"
+    ]
+  },
+  {
+    "id": "rotation",
+    "name": "Rotacja tułowia",
+    "english_name": "Rotation",
+    "body_part": "Plecy",
+    "category": "mobilizacja",
+    "description": "Kontrolowany obrót tułowia.",
+    "instructions": "Stań stabilnie i powoli obróć tułów w komfortowym zakresie. Wróć do pozycji wyjściowej.",
+    "image": "assets/exercises/rotation.png",
+    "analysis_supported": false,
+    "source": "https://info.functionalmovement.com/qs-welcome",
+    "steps": [
+      "Stań stabilnie, bez wymuszania ustawienia stóp.",
+      "Powoli obróć tułów w jedną stronę.",
+      "Wróć do środka i powtórz w drugą stronę."
+    ],
+    "common_errors": [
+      "Szarpanie tułowiem",
+      "Wymuszanie zakresu obrotu"
+    ]
+  },
+  {
+    "id": "balance",
+    "name": "Równowaga jednonóż",
+    "english_name": "Balance",
+    "body_part": "Równowaga",
+    "category": "stabilizacja",
+    "description": "Utrzymanie stabilnej pozycji na jednej nodze.",
+    "instructions": "Stań przy stabilnym podparciu. Unieś jedną stopę i utrzymaj równowagę tylko tak długo, jak jest to bezpieczne.",
+    "image": "assets/exercises/balance.png",
+    "analysis_supported": false,
+    "source": "https://info.functionalmovement.com/qs-welcome",
+    "steps": [
+      "Stań obok stabilnego podparcia.",
+      "Unieś jedną stopę, zachowując kontrolę.",
+      "Opuść stopę i zmień stronę."
+    ],
+    "common_errors": [
+      "Ćwiczenie bez bezpiecznego podparcia",
+      "Kontynuowanie mimo utraty stabilności"
+    ]
+  },
+  {
+    "id": "squat",
+    "name": "Przysiad",
+    "english_name": "Squat",
+    "body_part": "Nogi",
+    "category": "wzmacnianie",
+    "description": "Kontrolowane obniżenie i uniesienie ciała.",
+    "instructions": "Stań stabilnie, zegnij biodra i kolana w komfortowym zakresie, a następnie spokojnie wróć do stania.",
+    "image": "assets/exercises/squat.png",
+    "analysis_supported": false,
+    "source": "https://info.functionalmovement.com/qs-welcome",
+    "steps": [
+      "Stań stabilnie, stopy oprzyj na podłożu.",
+      "Zegnij biodra i kolana w wygodnym zakresie.",
+      "Wróć spokojnie do pozycji stojącej."
+    ],
+    "common_errors": [
+      "Utrata stabilnego oparcia stóp",
+      "Wymuszanie głębokości przysiadu"
+    ]
+  }
+]
